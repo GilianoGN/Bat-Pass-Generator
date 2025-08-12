@@ -8,15 +8,15 @@ import { BatBarButton } from '../../components/batbarbutton/BatBarButton';
 
 
 export default function Home(){
-  const [isActive, setisActive] = useState(false);
-  const [passwordLength, setpasswordLength] = useState(8);
+  const [isActive, setIsActive] = useState(false);
+  const [passwordLength, setPasswordLength] = useState(8);
 
   function handleSymbol(){
-    setisActive((oldValue:boolean) => !oldValue);
+    setIsActive((oldValue:boolean) => !oldValue);
   }
 
   function handleSetPasswordLength(lenght: number) {
-    setpasswordLength(lenght);
+    setPasswordLength(lenght);
   }
 
     return(

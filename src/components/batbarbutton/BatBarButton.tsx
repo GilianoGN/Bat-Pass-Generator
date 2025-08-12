@@ -1,4 +1,4 @@
-import React, { useState } from 'react';
+import React from 'react';
 import { View, Image, TouchableOpacity } from 'react-native';
 import { styles } from './BatBarButtonStyles';
 import batLogo from '../../assets/bat-logo.png';

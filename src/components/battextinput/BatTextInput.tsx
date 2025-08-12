@@ -11,6 +11,7 @@ export function BatTextInput(props:BatTextInputProps) {
     style={styles.inputer}
     placeholder='pass'
     value={props.pass}
+    editable={false}
     >
     </TextInput>
   );
